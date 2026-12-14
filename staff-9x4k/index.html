@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Staff Desk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="../assets/js/compat.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/icons.js"></script>
+    <script src="../assets/js/themes.js"></script>
+    <script src="../assets/js/seasons.js"></script>
+    <script src="../assets/js/theme-studio.js"></script>
+    <script src="../assets/js/brand.js"></script>
+    <script src="../assets/js/media.js"></script>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link rel="stylesheet" href="../assets/css/staff-skin.css">
+    <link rel="stylesheet" href="../assets/css/seasons.css">
+    <link rel="stylesheet" href="../assets/css/chart.css">
+  </head>
+  <body class="adm">
+    <div id="live" class="sr" role="status" aria-live="polite"></div>
+    <div id="login" class="lg">
+      <div class="card lgc">
+        <div class="mk"><svg class="i"><use href="#i-shield"/></svg></div>
+        <h2>Staff sign in</h2>
+        <p class="mute" style="margin-top:6px" data-b="school">Veritas College of Irosin · Suggestion Box</p>
+        <form id="lf">
+          <label for="em">Email</label><input id="em" type="email" required autocomplete="username"><label for="pw">Password</label><input id="pw" type="password" required autocomplete="current-password"><button class="btn lgb">Sign in</button>
+          <div class="lgx"><a href="#" id="fp">Forgot password?</a><button type="button" class="tg" aria-label="Switch light or dark mode"></button></div>
+          <p id="lerr" class="mute" role="alert"></p>
+        </form>
+      </div>
+    </div>
+    <div id="app" class="shell" hidden>
+      <aside class="side">
+        <div class="logo"><i>V</i><span data-b="desk">Staff Desk</span></div>
+        <button class="nv" data-v="overview"><svg class="i"><use href="#i-grid"/></svg><span>Overview</span></button>
+        <button class="nv" data-v="inbox"><svg class="i"><use href="#i-inbox"/></svg><span>Inbox</span><em id="nb" hidden></em></button>
+        <button class="nv" data-v="updates"><svg class="i"><use href="#i-megaphone"/></svg><span>Updates</span></button>
+        <button class="nv" data-v="themes"><svg class="i"><use href="#i-palette"/></svg><span>Themes</span></button>
+        <button class="nv" data-v="account"><svg class="i"><use href="#i-user"/></svg><span>Account</span></button>
+        <div class="who" id="who"></div>
+      </aside>
+      <main>
+        <header class="top">
+          <h1 id="vt">Overview</h1>
+          <div class="acts"><span class="live off" id="lv" title="Connecting…"><i></i><span>Syncing</span></span><button class="ib" id="xp" hidden title="Export CSV" aria-label="Export CSV"><svg class="i"><use href="#i-download"/></svg></button><button class="ib" id="rf" title="Refresh" aria-label="Refresh"><svg class="i"><use href="#i-refresh"/></svg></button><button class="ib tg" aria-label="Toggle theme"></button><button class="ib" id="out" title="Sign out" aria-label="Sign out"><svg class="i"><use href="#i-logout"/></svg></button></div>
+        </header>
+        <div id="view"></div>
+      </main>
+    </div>
+
+    <dialog id="dlg" aria-label="Submission details">
+      <div id="dbody" class="dbody"></div>
+    </dialog>
+
+    <dialog id="cf" class="dlg-sm" aria-label="Confirm delete">
+      <div class="dgb">
+        <h3 style="margin-bottom:8px">Delete this submission?</h3>
+        <p class="mute">This permanently removes it, including your reply and notes. It can't be undone.</p>
+      </div>
+      <div class="dgf"><button class="btn ghost" data-a="cno">Cancel</button><button class="btn danger" data-a="cyes">Delete</button></div>
+    </dialog>
+
+    <dialog id="dc" class="dlg-sm" aria-label="Discard unsaved changes">
+      <div class="dgb">
+        <h3 style="margin-bottom:8px">Discard your changes?</h3>
+        <p class="mute">You have edits that are not saved yet. If you leave now, they will be lost.</p>
+      </div>
+      <div class="dgf"><button class="btn ghost" data-a="dkeep">Keep editing</button><button class="btn danger" data-a="dyes">Discard</button></div>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0" crossorigin="anonymous"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/trend-chart.js"></script>
+    <script src="../assets/js/staff.js"></script>
+  </body>
+</html>
